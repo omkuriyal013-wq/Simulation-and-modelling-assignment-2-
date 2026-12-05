@@ -1,1 +1,2 @@
-# Simulation-and-modelling-assignment-2-
+Name: Om Kuriyal
+Roll No: 102303819
